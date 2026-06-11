@@ -1,0 +1,7 @@
+Titanic Dataset EDA - Key Insights
+
+1. Female passengers had a significantly higher survival rate than male passengers.
+2. First-class passengers showed the highest survival probability.
+3. Third-class passengers had the lowest survival rate.
+4. Most passengers were between 20 and 40 years old.
+5. Children generally had better survival chances compared to adults.
